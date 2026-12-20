@@ -1,0 +1,20 @@
+# Maven
+target/
+
+# H2 file database
+data/
+
+# Vaadin / Node
+node_modules/
+frontend/generated/
+.vaadin/
+src/main/frontend/generated/
+src/main/bundles/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
